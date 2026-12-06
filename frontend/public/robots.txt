@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://map-app-ashy-xi.vercel.app/sitemap.xml
